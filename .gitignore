@@ -1,0 +1,43 @@
+# Ignore node modules
+node_modules/
+
+# Python virtual environment
+venv/
+env/
+
+# Ignore environment variables
+.env
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore log files
+*.log
+
+# Ignore OS/system files
+.DS_Store
+Thumbs.db
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore build and dist folders
+dist/
+build/
+
+# Ignore cache
+.cache/
+
+# Ignore npm debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Ignore .pytest cache
+.pytest_cache/
+node_modules/
+.env
+venv/
+__pycache__/
